@@ -1,0 +1,111 @@
+{
+  "name": "OneOPCAI Clipper",
+  "version": "0.5.19",
+  "target": "store",
+  "defaultOrigin": "https://agentschool.me",
+  "apiOrigin": "https://api.agentschool.me",
+  "zip": "oneopcai-clipper-0.5.19.zip",
+  "sha256": "24d003b204cb735da1a772be7d7342ae204b63574f89b63f4adf6fe90cb77703",
+  "files": [
+    {
+      "name": "manifest.json",
+      "sha256": "3a56218923115f9f90dde3247bd35cc58dd588d69d65532e65bf52a78d7903de"
+    },
+    {
+      "name": "LICENSE.txt",
+      "sha256": "934a78af3c29f34876b887b83c4fdf0a542f2b7d53cc1998356683caaa62c31a"
+    },
+    {
+      "name": "sidepanel.html",
+      "sha256": "a4d6be76b6e843f8c3212d9901c186faaa72937955e85f5df94357d5769b39dd"
+    },
+    {
+      "name": "sidepanel.css",
+      "sha256": "85d558bffc0769801ee2f93efaa4be52f8eb828b976c4280ff2bcf470c82eee2"
+    },
+    {
+      "name": "sidepanel.js",
+      "sha256": "b8cfd09ee32b7e0b2527b98b261df40df18238cbddb4c1fac80f7a884be35d70"
+    },
+    {
+      "name": "context.js",
+      "sha256": "76cccbae468ec9b84586347be427b680fd3eee6eda22950ad4d0681af4ddbc52"
+    },
+    {
+      "name": "extractor.js",
+      "sha256": "b2fba054e160652ed7912d38aa32ed0558e9ba03044844bffa4c22ce1a55a7f9"
+    },
+    {
+      "name": "target.js",
+      "sha256": "490174afbdcbf3697e01166b3ca5cff20d981e6ee690d6513487bc8998991d2f"
+    },
+    {
+      "name": "config.js",
+      "sha256": "ae00e7fee9e6103ae3e7acabf6330ab4d8f8d34d00ce216855ac694e87c80560"
+    },
+    {
+      "name": "worker.js",
+      "sha256": "c348327013547eb345c71a7f607b8915703a571d9aec54c3dffe92392971d08f"
+    },
+    {
+      "name": "session.js",
+      "sha256": "36b9f44d3f7f6a3eacbab99ed1d6a80426a380287c73b05642301ce20857882e"
+    },
+    {
+      "name": "cards.js",
+      "sha256": "2c5c87b7b6ccbbb9985732fe9bc5f46a2d8612f9933e54f6cf6ebbb021ecd1dc"
+    },
+    {
+      "name": "download.js",
+      "sha256": "99396578bafecaf8389b205d3e3b7381e007ac1c9bbd94fadace989b1147aaa2"
+    },
+    {
+      "name": "playback-observer.js",
+      "sha256": "d2d9a811657fec527c8b1d02d07261baa5ca5c770629f0967418c38aced96945"
+    },
+    {
+      "name": "playback-file.js",
+      "sha256": "bf867e137b87f3a5c9074313a1e553d29434378ac15160753a2d81ee6a025cd7"
+    },
+    {
+      "name": "playback-disk.html",
+      "sha256": "46a6256b520146853ce72a33ac284c7556c59d9ab889ae960925ae97c5e5587c"
+    },
+    {
+      "name": "placement.js",
+      "sha256": "fab9d909782125b77d2a0a4aa858a352274108dc191c21061a8a7ff754ee088e"
+    },
+    {
+      "name": "content.js",
+      "sha256": "bfff6217a58a62e384b404fb308b5ebc315ca545e8623e0910de869f3e2c6413"
+    },
+    {
+      "name": "mediabunny.js",
+      "sha256": "e71c7e1047806e3d8280019d915ed068704f25a379ffc2afaafc60343dcd3584"
+    },
+    {
+      "name": "mediabunny-LICENSE.txt",
+      "sha256": "45be2182a066dd8890ec00b0f937b5bd1c24c9dfff24590055b0f4e1f4a0334a"
+    },
+    {
+      "name": "icons/icon-16.png",
+      "sha256": "dd5de2f82e66660c399a051958869187fef8aeb33aae27c56229aceb49b275c0"
+    },
+    {
+      "name": "icons/icon-24.png",
+      "sha256": "055e2f3919ad2c336a4d32129855c825e27f1ea80fb6c49fee76a974437c259f"
+    },
+    {
+      "name": "icons/icon-32.png",
+      "sha256": "163fd104083371f9e59df89a854697c19194a1f274a428e8c56e108f187b83e5"
+    },
+    {
+      "name": "icons/icon-48.png",
+      "sha256": "aff4602b7a89dd048162e7815a44ea9ea9fb4907680788e9af41079d5c14f490"
+    },
+    {
+      "name": "icons/icon-128.png",
+      "sha256": "22700b8e7da641fff32a9878c6a8869db9a57c144983e9059ff236cc26a7e272"
+    }
+  ]
+}
