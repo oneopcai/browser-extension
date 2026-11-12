@@ -9,7 +9,7 @@
 - [Gitee 下载（国内推荐）](https://gitee.com/oneopcai/browser-extension/raw/main/clipper/oneopcai-clipper-0.5.19.zip)
 - [GitHub 下载](https://raw.githubusercontent.com/oneopcai/browser-extension/main/clipper/oneopcai-clipper-0.5.19.zip)
 
-SHA-256：`24d003b204cb735da1a772be7d7342ae204b63574f89b63f4adf6fe90cb77703`。包内文件指纹见[校验清单](https://gitee.com/oneopcai/browser-extension/raw/main/clipper/oneopcai-clipper-0.5.19.zip.json)。
+SHA-256：`24d003b204cb735da1a772be7d7342ae204b63574f89b63f4adf6fe90cb77703`。
 
 ## 安装
 
@@ -41,10 +41,3 @@ Clipper 的自有代码按 MIT 许可证发布，完整条款见安装包里的 
 Clipper 面向个人学习、研究和资料整理。软件许可不授予第三方视频、音频、字幕或转写内容的使用权。作品可以公开播放，并不意味着可以自由下载、转载或公开分享。
 
 请仅在你拥有相应权利、已获得必要授权，或适用法律允许的范围内下载、转写、上传或分享内容。请遵守适用的平台规则，勿使用 Clipper 批量搬运、未经授权转载或销售他人作品。
-
-## 版本历史
-
-| 版本 | 日期 | 要点 |
-| --- | --- | --- |
-| 0.5.19 | 2026-11-12 | 支持抖音详情页和精选视频本地下载，更新页面浮窗和品牌图标，安装包随附 MIT 与 MPL-2.0 许可 |
-| 0.5.6 | 2026-11-02 | 统一登录改为在当前窗口的新标签页打开 |
