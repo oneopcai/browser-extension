@@ -1,15 +1,15 @@
 # OneOPCAI Clipper · 一人AI突围社媒插件助手
 
-在抖音作品旁收藏到 AgentSchool「自媒体工作台」，或将你有权保存的视频下载到本机。收藏需要登录，视频下载在浏览器本地完成。
+在抖音作品旁收藏到 AgentSchool「自媒体工作台」，或将你有权保存的视频下载到本机；也可导出作品评论与账号主页作品快照。收藏需要登录，视频下载在浏览器本地完成。
 
 ## 下载
 
-**当前版本 0.5.19**
+**当前版本 0.6.2**
 
-- [Gitee 下载（国内推荐）](https://gitee.com/oneopcai/browser-extension/raw/main/clipper/oneopcai-clipper-0.5.19.zip)
-- [GitHub 下载](https://raw.githubusercontent.com/oneopcai/browser-extension/main/clipper/oneopcai-clipper-0.5.19.zip)
+- [Gitee 下载（国内推荐）](https://gitee.com/oneopcai/browser-extension/raw/main/clipper/oneopcai-clipper-0.6.2.zip)
+- [GitHub 下载](https://raw.githubusercontent.com/oneopcai/browser-extension/main/clipper/oneopcai-clipper-0.6.2.zip)
 
-SHA-256：`24d003b204cb735da1a772be7d7342ae204b63574f89b63f4adf6fe90cb77703`。
+SHA-256：`1792b0ea655c22ed7e2f0ec34ac16e94bad29b49dbd75cbe836115cc85af987a`。
 
 ## 安装
 
@@ -30,9 +30,15 @@ Chrome 可能提示「请停用开发者模式扩展」。如果希望继续使�
 
 - **收藏**：在抖音支持的内容旁点书签图标，作品会存入自媒体工作台。首次使用时，从插件助手侧栏进入平台统一登录。
 - **下载**：在抖音视频详情页、精选列表卡片或精选作品弹层点下载箭头。插件优先选择兼容性较好的 H.264 视频，按需在本机封装有声 MP4。是否可下载取决于当前页面提供的媒体资源与保存状态。
+- **评论导出**：在抖音作品页导出评论和回复。
+- **主页快照**：在抖音账号主页导出作品快照，默认且最多 18 条；登录状态同样受 18 条上限约束。
 - **页面操作按钮**：在插件侧栏设置书签和下载图标的显示方式。网页数字球可展开浮窗，点右上角 × 收起。
 
 [查看 AgentSchool 接入说明](https://docs.agentschool.me/agent-onboarding.md)
+
+## 桌面端
+
+需要在本机接收评论导出文件或处理下载任务时，可配合 [OneOPCAI Clipper Desktop](https://gitee.com/oneopcai/desktop)（[GitHub](https://github.com/oneopcai/desktop)）使用。
 
 ## 代码许可与内容使用
 
